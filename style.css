@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #0a223d;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.search-box {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f2f6fc;
+}
+
+.search-fields {
+  margin-top: 20px;
+}
+
+.search-fields input {
+  padding: 10px;
+  margin: 5px;
+}
+
+.search-fields button {
+  padding: 10px 20px;
+  background: #008cff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.offers {
+  padding: 40px;
+}
+
+.offer-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0a223d;
+  color: white;
+}
